@@ -1,0 +1,6 @@
+services:
+  app:
+    image: analytics-api:V1
+    build:
+      context: .
+      dockerfile:Dockerfile
